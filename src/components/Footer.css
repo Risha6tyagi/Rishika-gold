@@ -1,0 +1,117 @@
+.site-footer {
+  background-color: var(--color-forest);
+  color: var(--color-ivory);
+  padding-top: clamp(3.5rem, 6vw, 4.75rem);
+  padding-bottom: 2.25rem;
+  border-top: 1px solid var(--color-gold);
+}
+
+.site-footer__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) repeat(3, minmax(0, 1fr));
+  gap: clamp(2rem, 4vw, 3.25rem);
+}
+
+.site-footer__description {
+  margin-top: 1.15rem;
+  max-width: 34ch;
+  font-size: 0.92rem;
+  line-height: 1.7;
+  color: rgba(247, 243, 234, 0.78);
+}
+
+.site-footer__heading {
+  font-family: var(--font-sans);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+  margin-bottom: 1.15rem;
+}
+
+.site-footer__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.site-footer__link {
+  font-size: 0.92rem;
+  color: rgba(247, 243, 234, 0.86);
+  transition: color 0.2s var(--ease-editorial);
+}
+
+.site-footer__link:hover {
+  color: var(--color-gold);
+}
+
+.site-footer__link--button {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  text-align: left;
+}
+
+.site-footer__note {
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: rgba(247, 243, 234, 0.78);
+}
+
+.site-footer__cta {
+  margin-top: 1.15rem;
+  display: inline-block;
+  padding: 0.65rem 1.25rem;
+  border: 1px solid var(--color-gold);
+  border-radius: var(--radius-sharp);
+  font-size: 0.76rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-ivory);
+  transition:
+    background-color 0.25s var(--ease-editorial),
+    color 0.25s var(--ease-editorial);
+}
+
+.site-footer__cta:hover {
+  background-color: var(--color-gold);
+  color: var(--color-forest);
+}
+
+.site-footer__bottom {
+  margin-top: 3.25rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(177, 138, 74, 0.3);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-size: 0.82rem;
+  color: rgba(247, 243, 234, 0.72);
+}
+
+.site-footer__bottom-meta {
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.74rem;
+  color: var(--color-gold);
+}
+
+@media (max-width: 920px) {
+  .site-footer__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .site-footer__grid {
+    grid-template-columns: 1fr;
+  }
+}

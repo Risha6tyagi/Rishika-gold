@@ -1,0 +1,29 @@
+:root {
+  /* Brand Colour Palette */
+  --color-ivory: #f7f3ea;
+  --color-ivory-light: #fbf9f4;
+  --color-forest: #263b30;
+  --color-forest-hover: #1d2e25;
+  --color-gold: #b18a4a;
+  --color-gold-soft: rgba(177, 138, 74, 0.28);
+  --color-gold-hairline: rgba(177, 138, 74, 0.35);
+  --color-sand: #e9dfce;
+  --color-terracotta: #92563b;
+  --color-charcoal: #292923;
+  --color-charcoal-muted: #59574e;
+  --color-white: #ffffff;
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Layout & Spacing */
+  --container-max: 1220px;
+  --container-padding: clamp(1.25rem, 4vw, 3rem);
+  --section-space: clamp(4.5rem, 8vw, 7rem);
+  --radius-sharp: 2px;
+  --nav-height: 78px;
+
+  /* Transitions */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+}
